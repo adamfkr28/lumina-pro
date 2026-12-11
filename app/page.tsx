@@ -212,7 +212,7 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="border-t border-zinc-900 py-8 text-center text-zinc-600 text-sm mt-auto">
-        <p>© {new Date().getFullYear()} Lumina Pro. Crafted with Next.js & Jimp.</p>
+       <p>© 2026 Lumina Pro. Crafted with Next.js & Jimp.</p>
       </footer>
     </main>
   );
